@@ -64,5 +64,131 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Nutiliti is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Nutiliti provides a utility management platform for property managers, offering seamless activation and deactivation of services, full‑service bill management, accounting reconciliation, and real‑time data transparency via a comprehensive REST API. The solution helps reduce vacancy days, boost NOI, and streamline tenant billing and collections with dedicated support and customizable endpoints.
+
+**Areas:** Company · Utility Management · Property Management · Billing · Real-time Data
+
+## Nutiliti on APIs.io
+
+Everything profiled for Nutiliti is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/nutiliti/](https://apis.io/providers/nutiliti/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [Nutiliti Bills API](https://apis.io/apis/nutiliti/nutiliti-bills-api/) — Retrieve a tenant's bills and the details of an individual bill.
+- [Nutiliti Houses API](https://apis.io/apis/nutiliti/nutiliti-houses-api/) — List the houses in your organization and the utility accounts on each.
+- [Nutiliti Reports API](https://apis.io/apis/nutiliti/nutiliti-reports-api/) — Pull reconciliation reports across your organization's bills and payments.
+- [Nutiliti Sandbox API](https://apis.io/apis/nutiliti/nutiliti-sandbox-api/) — Provision isolated sandbox environments seeded with sample data for testing.
+- [Nutiliti Utility Accounts API](https://apis.io/apis/nutiliti/nutiliti-utility-accounts-api/) — Look up utility accounts and schedule them for immediate activation.
+- [Nutiliti Webhook Endpoints API](https://apis.io/apis/nutiliti/nutiliti-webhook-endpoints-api/) — Manage the endpoints that receive your organization's webhook events.
+- [Nutiliti Webhook Events API](https://apis.io/apis/nutiliti/nutiliti-webhook-events-api/) — Fire mock webhook events against your endpoints (sandbox only).
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Nutiliti Webhooks](https://apis.io/asyncapis/nutiliti/nutiliti-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Nutiliti Agentic Access](https://apis.io/agentic-access/nutiliti/nutiliti-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ActivateNowBody](https://apis.io/schemas/nutiliti/nutiliti-activate-now-body/)
+- [AddEndpointBody](https://apis.io/schemas/nutiliti/nutiliti-add-endpoint-body/)
+- [ApiSuccessResponse_ReconciliationReportResponse-Array_](https://apis.io/schemas/nutiliti/nutiliti-api-success-response-reconciliation-report-response-array/)
+- [ApiSuccessResponse_UtilityAccountUpdatedDataPayload-Array_](https://apis.io/schemas/nutiliti/nutiliti-api-success-response-utility-account-updated-data-payload-array/)
+- [Partial_BillAvailablePayload_](https://apis.io/schemas/nutiliti/nutiliti-partial-bill-available-payload/)
+- [Partial_UtilityAccountUpdatedDataPayload_](https://apis.io/schemas/nutiliti/nutiliti-partial-utility-account-updated-data-payload/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Nutiliti Context](https://apis.io/jsonld/nutiliti/nutiliti-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Nutiliti API Rules](https://apis.io/rules/nutiliti/nutiliti-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Nutiliti Authentication](https://apis.io/security/nutiliti/nutiliti-authentication/)
+- [Nutiliti Domain Security](https://apis.io/security/nutiliti/nutiliti-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.nutiliti.com/)
+- [Terms of service](https://www.nutiliti.com/terms)
+- [Privacy policy](https://www.nutiliti.com/privacy-policy)
+- [GitHub](https://github.com/Nutiliti)
+
+## API Evangelist rating
+
+**Kin Score 46.4** — developing · rubric 0.27.0 · scored 2026-12-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 72.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 13.2 |
+| Developer ergonomics | 25.5 |
+| Access clarity | 21.1 |
+
+**Agent readiness 42.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 20.5** — Energy & Utilities
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/nutiliti/](https://apis.io/providers/nutiliti/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Nutiliti: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/nutiliti/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
